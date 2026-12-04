@@ -19,6 +19,6 @@ Página estática (HTML + CSS, sem build). Plano do programa: repo privado `ia-2
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-profissional-2030/cursos/335-profissional-2030-programa-aberto-base-comum-4-formacoes-de-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissional-2030/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissional-2030/cursos/)
+- [Ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-profissional-2030/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-profissional-2030/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-profissional-2030/)
